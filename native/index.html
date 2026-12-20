@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="ru">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Форма авторизации</title>
+        <link rel="stylesheet" href="native.css">
+    </head>
+
+    <body>
+        <header>
+            <p>Добро пожаловать на официальный сайт ФК «Спартак»</p>
+            <img src="images/spartak.png" alt="" width="150" height="150">
+            <button type="button" id="vision-toggle" aria-pressed="false">Версия для слабовидящих</button>
+        </header>   
+
+        <main>
+            <section class="card">
+                <h1>Вход</h1>
+                <form novalidate>
+                    <label for="login">
+                        Введите почту:
+                        <input type="email" id="login" placeholder="ivanovivan@gmail.com" autocomplete="email" aria-describedby="email-error" required>
+                        <span class="error-message" id="email-error" role="alert"></span>
+                    </label>
+                    <label for="password">
+                        Введите пароль:
+                        <input type="password" id="password" placeholder="Ваня1234" autocomplete="current-password" aria-describedby="password-error" required>
+                        <span class="error-message" id="password-error" role="alert"></span>
+                    </label>
+                    <label for="question" class="remember">
+                        <input type="checkbox" id="question">
+                        Сохранять сессию?
+                    </label>
+                    <p class="status-message" id="form-status" role="status" aria-live="polite"></p>
+                    <button type="submit" class="button-primary">Войти</button>
+                    <p>или</p>
+                    <button type="button" class="google">
+                        <img src="images/google.png" alt="" width="20" height="20">
+                        Войти через Google
+                    </button>
+                    <button type="button" class="vk">
+                        <img src="images/vk.jpg" alt="" width="20" height="20">
+                        Войти через VK
+                    </button>
+                    <button type="button" class="yandex">
+                        <img src="images/yandex.png" alt="" width="20" height="20">
+                        Войти через Yandex
+                    </button>
+                </form>
+            </section>
+        </main>
+
+        <footer>
+            <a href="#">Политика конфиденциальности</a>
+            <a href="#">Условия пользования</a>
+        </footer>
+        <script src="native.js"></script>
+    </body>
+</html>
